@@ -3,7 +3,9 @@ def get_students():
     students = [
         {"id": 1, "name": "Rahul"},
         {"id": 2, "name": "Priya"},
-        {"id": 3, "name": "Aman"}
+        {"id": 3, "name": "Aman"},
+        {"id": 4, "name": "Ikbal"},
+        {"id": 5, "name": "Abdin"}
     ]
 
     return students
